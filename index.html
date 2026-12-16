@@ -105,6 +105,48 @@
   .block-head h2{font-size:19px;margin:0;font-weight:700;letter-spacing:-.01em}
   .block-head a{font-size:13.5px}
 
+  /* AI Engineer course path */
+  .course{border:1px solid var(--green-border);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow);overflow:hidden}
+  .course-head{padding:24px 26px 22px;background:var(--green-bg);border-bottom:1px solid var(--green-border)}
+  @media (max-width:560px){.course-head{padding:20px 18px}}
+  .course-head .course-by{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;font-weight:600;color:var(--green);margin:0 0 8px}
+  .course-head h2{font-size:26px;line-height:1.2;margin:0 0 8px;letter-spacing:-.02em}
+  .course-head .course-lede{margin:0;max-width:64ch;font-size:15px}
+  .course-head .course-lede b{color:var(--text)}
+  .course-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+  @media (max-width:560px){.course-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
+  .course-stat{background:var(--surface);border:1px solid var(--green-border);border-radius:8px;padding:12px 14px}
+  .course-stat b{display:block;font-size:24px;line-height:1.05;letter-spacing:-.02em}
+  .course-stat span{font-size:12.5px;color:var(--muted);font-weight:600}
+  .course-track{display:flex;gap:3px;margin-top:16px}
+  .course-track i{height:8px;border-radius:99px;display:block}
+  .course-track-labels{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--muted);font-weight:600;margin-top:6px}
+  .course-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+  .btn-course{padding:11px 20px;font-size:15px;border-radius:9px}
+  .course-note{font-size:13px;color:var(--muted)}
+  .course-body{padding:20px 26px 6px}
+  @media (max-width:560px){.course-body{padding:18px 18px 2px}}
+  .course-features{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 20px;padding:0;font-size:13.5px}
+  .course-features li{display:flex;gap:7px;align-items:flex-start}
+  .course-features li::before{content:"✓";color:var(--green);font-weight:700;flex:none}
+  .phase{margin-bottom:20px}
+  .phase-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+  .phase-head .phase-tag{font-size:12px;font-weight:700;color:var(--green);background:var(--green-bg);border:1px solid var(--green-border);border-radius:999px;padding:2px 10px}
+  .phase-head h3{font-size:15px;margin:0}
+  .phase-head span:last-child{font-size:12.5px;color:var(--muted)}
+  .path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media (max-width:680px){.path{grid-template-columns:1fr}}
+  .module{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--border);border-radius:8px;background:var(--surface);padding:13px 14px}
+  .module:hover{border-color:var(--border-strong)}
+  .mod-num{width:34px;height:34px;border-radius:50%;border:2px solid var(--mc,var(--green));background:var(--surface-2);color:var(--text);display:grid;place-items:center;font-size:13px;font-weight:700;flex:none}
+  .module h4{margin:1px 0 0;font-size:14.5px;line-height:1.3}
+  .mod-meta{font-size:12px;color:var(--muted);font-weight:600;margin:2px 0 4px}
+  .module p{margin:0;font-size:12.5px;line-height:1.45;color:var(--muted)}
+  .course-foot{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:18px 26px;background:var(--surface-2);border-top:1px solid var(--border)}
+  @media (max-width:560px){.course-foot{padding:16px 18px}}
+  .course-foot p{margin:0;font-size:14px;flex:1 1 260px}
+  .course-foot p b{display:block;font-size:15px}
+
   /* tech stack */
   .stack-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px}
   .stack-item{display:flex;align-items:center;gap:10px;border:1px solid var(--border);background:var(--surface);border-radius:8px;padding:11px 13px;font-weight:600;font-size:14px;min-height:48px}
@@ -177,6 +219,7 @@
     </a>
     <nav class="topnav" aria-label="Sections">
       <a href="#about">Overview</a>
+      <a href="#course-path">Course Path</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
@@ -266,6 +309,91 @@
         </div>
       </div>
 
+      <!-- AI Engineer Course Path -->
+      <!-- Coursework buttons link to the live public coursework URL and open
+           in a new tab; update the hrefs below if it moves. -->
+      <section class="block" id="course-path" aria-labelledby="course-path-title">
+        <div class="course">
+          <div class="course-head">
+            <p class="course-by"><span class="badge badge-feat">New</span> By Pranav Gadde · AI Engineer &amp; FDE Coursework</p>
+            <h2 id="course-path-title">AI Engineer Course Path</h2>
+            <p class="course-lede">My A-to-Z, step-through course to becoming an <b>AI Engineer / Developer and Forward Deployed Engineer</b> — from Python and ML foundations through LLMs, RAG, agents and LLMOps to FDE craft. Walk it one step at a time, with an animated inside view of how each system actually works.</p>
+            <div class="course-stats" aria-label="Course size">
+              <div class="course-stat"><b>14</b><span>Modules</span></div>
+              <div class="course-stat"><b>62</b><span>Lessons</span></div>
+              <div class="course-stat"><b>372</b><span>Steps</span></div>
+            </div>
+            <div class="course-track" aria-hidden="true">
+              <i style="flex:12;background:#d9a05b"></i><i style="flex:13;background:#8a5fc0"></i><i style="flex:15;background:#3f8f7a"></i><i style="flex:13;background:#5b8f9e"></i><i style="flex:9;background:#9e5b3f"></i>
+            </div>
+            <div class="course-track-labels" aria-hidden="true"><span>Start · Python &amp; ML foundations</span><span>Finish · FDE craft &amp; interviews</span></div>
+            <div class="course-actions">
+              <a class="btn btn-primary btn-course" href="https://pranavgadde12.github.io/ai-engineer-course-path/" target="_blank" rel="noopener">Open the coursework →</a>
+              <span class="course-note">Step-by-step diagrams · progress saves as you go</span>
+            </div>
+          </div>
+
+          <div class="course-body">
+            <ul class="course-features">
+              <li>Animated inside views — embeddings, vector DB, attention, agents</li>
+              <li>Hands-on Build exercise in every lesson</li>
+              <li>28 practice questions with explanations</li>
+              <li>6 reference blueprints</li>
+              <li>6 decision cheatsheets</li>
+            </ul>
+
+            <div class="phase">
+              <div class="phase-head"><span class="phase-tag">Phase 1</span><h3>Foundations</h3><span>Modules 1–3 · 12 lessons · 72 steps</span></div>
+              <ol class="path">
+                <li class="module" style="--mc:#d9a05b"><span class="mod-num">1</span><div><h4>Foundations</h4><p class="mod-meta">4 lessons · 24 steps</p><p>Python for AI engineers, the math you actually need, data, SQL &amp; pipelines, how ML learns.</p></div></li>
+                <li class="module" style="--mc:#5b9e6f"><span class="mod-num">2</span><div><h4>Machine Learning</h4><p class="mod-meta">4 lessons · 24 steps</p><p>Supervised learning, trees &amp; gradient boosting, clustering, feature engineering &amp; validation.</p></div></li>
+                <li class="module" style="--mc:#7a6fd0"><span class="mod-num">3</span><div><h4>Deep Learning</h4><p class="mod-meta">4 lessons · 24 steps</p><p>Neural networks from scratch, backprop &amp; optimizers, CNNs/RNNs, PyTorch workflow &amp; GPUs.</p></div></li>
+              </ol>
+            </div>
+
+            <div class="phase">
+              <div class="phase-head"><span class="phase-tag">Phase 2</span><h3>LLMs, end to end</h3><span>Modules 4–6 · 13 lessons · 78 steps</span></div>
+              <ol class="path" start="4">
+                <li class="module" style="--mc:#8a5fc0"><span class="mod-num">4</span><div><h4>Transformers &amp; LLMs</h4><p class="mod-meta">5 lessons · 30 steps</p><p>Tokenization &amp; embeddings, attention step by step, the transformer, pretraining, decoding.</p></div></li>
+                <li class="module" style="--mc:#c96f4a"><span class="mod-num">5</span><div><h4>Working with LLM APIs</h4><p class="mod-meta">4 lessons · 24 steps</p><p>Messages &amp; context, structured outputs &amp; function calling, streaming, cost, latency &amp; caching.</p></div></li>
+                <li class="module" style="--mc:#d9a05b"><span class="mod-num">6</span><div><h4>Prompt Engineering</h4><p class="mod-meta">4 lessons · 24 steps</p><p>Prompt fundamentals, few-shot &amp; reasoning, prompts as production systems, failure modes &amp; guardrails.</p></div></li>
+              </ol>
+            </div>
+
+            <div class="phase">
+              <div class="phase-head"><span class="phase-tag">Phase 3</span><h3>Build AI systems</h3><span>Modules 7–9 · 15 lessons · 90 steps</span></div>
+              <ol class="path" start="7">
+                <li class="module" style="--mc:#3f8f7a"><span class="mod-num">7</span><div><h4>Embeddings &amp; RAG</h4><p class="mod-meta">5 lessons · 30 steps</p><p>Embeddings deep dive, chunking &amp; ingestion, hybrid retrieval, grounded generation, reranking &amp; advanced RAG.</p></div></li>
+                <li class="module" style="--mc:#b3543f"><span class="mod-num">8</span><div><h4>Agents &amp; Tools</h4><p class="mod-meta">6 lessons · 36 steps</p><p>Tool calling, the ReAct agent loop, memory &amp; context engineering, multi-agent systems, MCP, computer &amp; code agents.</p></div></li>
+                <li class="module" style="--mc:#c05a7a"><span class="mod-num">9</span><div><h4>Fine-Tuning &amp; Customization</h4><p class="mod-meta">4 lessons · 24 steps</p><p>When to fine-tune, SFT &amp; training data, LoRA / PEFT &amp; quantization, RLHF, DPO &amp; RLAIF.</p></div></li>
+              </ol>
+            </div>
+
+            <div class="phase">
+              <div class="phase-head"><span class="phase-tag">Phase 4</span><h3>Ship it in production</h3><span>Modules 10–12 · 13 lessons · 78 steps</span></div>
+              <ol class="path" start="10">
+                <li class="module" style="--mc:#5b8f9e"><span class="mod-num">10</span><div><h4>Evaluation</h4><p class="mod-meta">4 lessons · 24 steps</p><p>Golden sets &amp; metrics, LLM-as-judge, benchmarks &amp; model selection, online eval &amp; red teaming.</p></div></li>
+                <li class="module" style="--mc:#7a8f3f"><span class="mod-num">11</span><div><h4>LLMOps &amp; Serving</h4><p class="mod-meta">5 lessons · 30 steps</p><p>Inference &amp; serving, tracing &amp; cost tracking, reliability, security &amp; compliance, AI system design.</p></div></li>
+                <li class="module" style="--mc:#b05a8f"><span class="mod-num">12</span><div><h4>Multimodal &amp; Voice</h4><p class="mod-meta">4 lessons · 24 steps</p><p>Vision-language models, speech &amp; voice agents, image &amp; video generation, multimodal RAG.</p></div></li>
+              </ol>
+            </div>
+
+            <div class="phase">
+              <div class="phase-head"><span class="phase-tag">Phase 5</span><h3>FDE craft &amp; career</h3><span>Modules 13–14 · 9 lessons · 54 steps</span></div>
+              <ol class="path" start="13">
+                <li class="module" style="--mc:#9e5b3f"><span class="mod-num">13</span><div><h4>FDE Craft</h4><p class="mod-meta">5 lessons · 30 steps</p><p>What an FDE does, discovery &amp; scoping, deploying in customer environments, demos &amp; adoption, expansion.</p></div></li>
+                <li class="module" style="--mc:#5b7a9e"><span class="mod-num">14</span><div><h4>Interviews &amp; Career</h4><p class="mod-meta">4 lessons · 24 steps</p><p>The AI Engineer / FDE interview map, portfolio projects, the 90-day roadmap, capstone: ship an AI product.</p></div></li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="course-foot">
+            <p><b>14 modules · 62 lessons · 372 steps</b>Start at Module 1, or search the course and jump straight to the concept you need.</p>
+            <a class="btn btn-primary btn-course" href="https://pranavgadde12.github.io/ai-engineer-course-path/" target="_blank" rel="noopener">Start the course path →</a>
+          </div>
+        </div>
+      </section>
+
       <!-- Projects -->
       <section class="block" id="projects">
         <div class="block-head">
@@ -294,8 +422,8 @@
               <a class="repo-name" href="https://github.com/pranavgadde12" target="_blank" rel="noopener">farmiq</a>
               <span class="badge badge-feat">Featured</span><span class="badge">Public</span>
             </div>
-            <p><b style="color:var(--text)">FarmIQ — AI Agriculture Marketplace</b> — Full-stack marketplace connecting farmers &amp; consumers, with a Claude Haiku-powered chat assistant (FastAPI + Supabase) that gives farmers crop, soil and pest advice and tells customers how a product was grown, using that product's own data.</p>
-            <div class="tags"><span class="tag">Claude</span><span class="tag">FastAPI</span><span class="tag">REST APIs</span></div>
+            <p><b style="color:var(--text)">FarmIQ — AI Agriculture Marketplace</b> — Full-stack marketplace connecting farmers &amp; consumers with AI-driven recommendations, powered by a RAG pipeline with Pinecone vector search.</p>
+            <div class="tags"><span class="tag">RAG</span><span class="tag">Pinecone</span><span class="tag">REST APIs</span></div>
             <div class="repo-foot">
               <span class="lang"><span class="dot" style="background:#f1e05a"></span>JavaScript</span>
               <span class="lang"><span class="dot" style="background:#61dafb"></span>Next.js</span>
@@ -355,7 +483,7 @@
               <p class="where">Chicago, IL · Accounts, Systems &amp; Compliance</p>
               <ul>
                 <li>Daily LexisNexis OFAC screening and AML / risk workflows; reconciled 4 high-volume accounts daily.</li>
-                <li>Built SQL pipelines and Python automation for financial data systems — cutting manual reporting effort by ~20%.</li>
+                <li>Built SQL pipelines and Python automation for financial data systems — cutting processing time by 80% and manual reporting effort by ~20%.</li>
                 <li>100% data integrity maintained on regulatory filings.</li>
               </ul>
             </div>
@@ -399,6 +527,7 @@
           <div class="stack-item"><span class="dot" style="background:#0078d4"></span><span>Azure<small>Cloud</small></span></div>
           <div class="stack-item"><span class="dot" style="background:#8250df"></span><span>LLMs &amp; Agents<small>Tool calling · RAG · Eval</small></span></div>
           <div class="stack-item"><span class="dot" style="background:#336791"></span><span>SQL / ETL<small>Pipelines · Informatica</small></span></div>
+          <div class="stack-item"><span class="dot" style="background:#1a7f37"></span><span>Pinecone<small>Vector search</small></span></div>
         </div>
 
         <div class="contrib" style="margin-top:16px" aria-hidden="true">
